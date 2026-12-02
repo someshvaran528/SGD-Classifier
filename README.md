@@ -32,8 +32,8 @@ To write a program to predict the type of species of the Iris flower using the S
 ```
 /*
 Program to implement the prediction of iris species using SGD Classifier.
-Developed by: Abhishek Kannan M
-RegisterNumber:  212224040007
+Developed by: M.Someshvaran
+RegisterNumber:  212225230270
 */
 
 from sklearn.datasets import load_iris
